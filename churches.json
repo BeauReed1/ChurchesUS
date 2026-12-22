@@ -1,0 +1,6 @@
+[
+  { "name": "Charleston Recovery Church", "path": "recoverychurch/", "type": "church" },
+  { "name": "Charleston Recovery Center", "path": "charlestonrecovery/", "type": "church" },
+  { "name": "Testing", "path": "testing/", "type": "church" },
+  { "name": "Testing Radio", "path": "testradio/", "type": "radio" }
+]
