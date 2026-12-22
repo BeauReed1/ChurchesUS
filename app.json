@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Church Portals",
+    "slug": "church-portals",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#f5f3fa",
+    "splash": {
+      "backgroundColor": "#3b2a6b"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.churchportals.app"
+    },
+    "android": {
+      "package": "com.churchportals.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#3b2a6b"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "17173a3c-a581-4055-a1d7-315602e39958"
+      }
+    }
+  }
+}
